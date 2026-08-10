@@ -14,49 +14,42 @@
     rel="stylesheet">
 </head>
 
-<body class="bg-[#09090b] text-white overflow-x-hidden">
-  <!-- Cursor Glow -->
-  <div id="cursor-glow" class="cursor-glow"></div>
-
+<body class="bg-[#050506] text-white overflow-x-hidden">
   <!-- Grid Background -->
   <div class="grid-bg"></div>
 
   <div class="relative z-10 flex min-h-screen items-center justify-center px-4 py-12">
-    <div class="w-full max-w-[600px] space-y-6">
+    <div class="w-full max-w-[600px] space-y-5">
 
       <!-- ===== HEADER SECTION ===== -->
       <header class="flex flex-col items-center text-center">
-        <!-- Avatar -->
-        <div class="relative mb-4">
-          <div class="avatar-glow absolute -inset-1 rounded-full opacity-60"></div>
+        <!-- Avatar with Gradient Glow -->
+        <div class="relative mb-5">
+          <div class="avatar-gradient-glow absolute -inset-1 rounded-full"></div>
           <div
-            class="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-full border-2 border-white/10 bg-zinc-800">
-            <svg class="h-14 w-14 text-white/60" fill="currentColor" viewBox="0 0 24 24">
-              <path
-                d="M12 12c2.67 0 8 1.34 8 4v2H4v-2c0-2.66 5.33-4 8-4zm0 0c-2.67 0-4-1.34-4-4s1.34-4 4-4 4 1.34 4 4-1.34 4-4 4z" />
-            </svg>
+            class="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-full border-2 border-white/10">
+            <img src="./img/Kiandra_linkind.png" alt="Kiandra Gagah Satria Utama" class="h-full w-full object-cover" />
           </div>
         </div>
 
-        <!-- Status Badge -->
+        <!-- Status Badge - Neon Green -->
         <div
-          class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-zinc-900/50 px-4 py-1.5 text-xs font-medium text-white/80 backdrop-blur-xl">
-          <span class="relative flex h-2 w-2">
-            <span
-              class="status-pulse absolute inline-flex h-full w-full animate-ping rounded-full bg-white/50 opacity-75"></span>
-            <span class="relative inline-flex h-2 w-2 rounded-full bg-white/80"></span>
+          class="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-4 py-1.5 text-xs font-medium text-emerald-300 backdrop-blur-xl shadow-[0_0_20px_rgba(52,211,153,0.15)]">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="status-pulse absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"></span>
           </span>
-          Open for Projects & Collaboration
+          🟢 Open for Projects & Collaboration
         </div>
 
         <!-- Name -->
-        <h1 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h1 class="text-3xl font-bold tracking-tight text-white sm:text-4xl drop-shadow-[0_0_20px_rgba(255,255,255,0.15)]">
           Kiandra Gagah Satria Utama
         </h1>
 
         <!-- Role Line -->
-        <p class="mt-2 font-mono text-xs tracking-[0.2em] uppercase text-zinc-400">
-          UI/UX DESIGNER | FULL STACK DEVELOPER | AI ENGINEER
+        <p class="mt-2 font-mono text-xs tracking-[0.2em] uppercase text-cyan-300/70">
+          UI/UX DESIGNER&nbsp;&nbsp;|&nbsp;&nbsp;FULL STACK DEVELOPER&nbsp;&nbsp;|&nbsp;&nbsp;AI ENGINEER
         </p>
 
         <!-- Bio -->
@@ -82,17 +75,15 @@
       <!-- ===== LINK CARDS ===== -->
       <section class="space-y-4">
 
-        <!-- Instagram Card -->
-        <div class="glass-card group" data-tilt>
+        <!-- 1. Instagram Card (Red/Magenta Tint) -->
+        <div class="glass-card card-instagram group" data-tilt>
           <div class="flex items-center gap-4">
-            <div
-              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-zinc-800/50">
-              <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <div class="icon-box icon-box-instagram shrink-0">
+              <svg class="h-6 w-6 text-pink-400" fill="currentColor" viewBox="0 0 24 24">
                 <path
                   d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 9.6.07 10.87.13 11.64.33 12.44.64c.79.31 1.46.68 2.13 1.35.67.67 1.04 1.34 1.35 2.13.31.8.51 1.57.57 2.84.06 1.27.07 1.68.07 4.94s-.01 3.67-.07 4.94c-.05 1.27-.25 2.04-.57 2.84-.31.79-.68 1.46-1.35 2.13-.67.67-1.34 1.04-2.13 1.35-.8.31-1.57.51-2.84.57-1.27.06-1.68.07-4.94.07s-3.67-.01-4.94-.07c-1.27-.05-2.04-.25-2.84-.57-.79-.31-1.46-.68-2.13-1.35C1.66 19.56 1.29 18.89 1 18.1c-.31-.8-.51-1.57-.57-2.84C.01 13.67 0 13.26 0 12s.01-1.68.07-2.94c.05-1.27.25-2.04.57-2.84.31-.79.68-1.46 1.35-2.13.67-.67 1.34-1.04 2.13-1.35.8-.31 1.57-.51 2.84-.57C8.33.01 8.74 0 12 0z" />
                 <path
-                  d="M12 5.84c-3.4 0-6.16 2.76-6.16 6.16s2.76 6.16 6.16 6.16 6.16-2.76 6.16-6.16-2.76-6.16-6.16-6.16zm0 10.16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z" />
-                <circle cx="12" cy="12" r="1.44" />
+                  d="M12 5.84c-3.4 0-6.16 2.76-6.16 6.16s2.76 6.16 6.16 6.16 6.16-2.76 6.16-6.16-2.76-6.16-6.16-6.16zm0 10.16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm6.24-10.38a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z" />
               </svg>
             </div>
             <div class="flex-1 min-w-0">
@@ -100,33 +91,61 @@
               <p class="text-sm text-zinc-400 truncate">@kian_drahd</p>
               <p class="text-xs text-zinc-500">Follow for daily updates</p>
             </div>
-          </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" data-copy="@kian_drahd" class="copy-btn glass-btn">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
-              </svg>
-              <span class="copy-text">Copy</span>
-              <span class="copied-text hidden">Copied!</span>
-            </button>
-            <a href="https://www.instagram.com/kian_drahd" target="_blank" rel="noopener noreferrer"
-              class="glass-btn flex-1 justify-center">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M10 6h4m-4 0v4h4V6m-4 0L8 8m6-2l2 2" />
-              </svg>
-              <span>Open</span>
-            </a>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-copy="@kian_drahd" class="copy-btn circular-btn btn-pink" aria-label="Copy Instagram handle">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
+                </svg>
+              </button>
+              <a href="https://www.instagram.com/kian_drahd" target="_blank" rel="noopener noreferrer"
+                class="circular-btn btn-external-pink" aria-label="Open Instagram">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- LinkedIn Card -->
-        <div class="glass-card group" data-tilt>
+        <!-- 2. Portfolio Website Card (Emerald/Teal Tint) -->
+        <div class="glass-card card-portfolio group" data-tilt>
           <div class="flex items-center gap-4">
-            <div
-              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-zinc-800/50">
-              <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <div class="icon-box icon-box-emerald shrink-0">
+              <svg class="h-6 w-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h3 class="font-semibold text-white">Portfolio Website</h3>
+              <p class="text-sm text-zinc-400 truncate">kiandragagah.dev</p>
+              <p class="text-xs text-zinc-500">Explore my selected works & projects</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-copy="kiandragagah.dev" class="copy-btn circular-btn btn-emerald" aria-label="Copy portfolio link">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
+                </svg>
+              </button>
+              <a href="#" target="_blank" rel="noopener noreferrer"
+                class="circular-btn btn-external-emerald" aria-label="Open portfolio website">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. LinkedIn Card (Electric Blue Tint) -->
+        <div class="glass-card card-linkedin group" data-tilt>
+          <div class="flex items-center gap-4">
+            <div class="icon-box icon-box-blue shrink-0">
+              <svg class="h-6 w-6 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
                 <path
                   d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.65-1.85 3.4-1.85 3.65 0 4.33 2.41 4.33 5.53v6.21zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" />
               </svg>
@@ -136,32 +155,28 @@
               <p class="text-sm text-zinc-400 truncate">Kiandra Gagah Satria Utama</p>
               <p class="text-xs text-zinc-500">Connect professionally</p>
             </div>
-          </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" data-copy="Kiandra Gagah Satria Utama" class="copy-btn glass-btn">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
-              </svg>
-              <span class="copy-text">Copy</span>
-              <span class="copied-text hidden">Copied!</span>
-            </button>
-            <a href="https://www.linkedin.com/in/kiandra-gagah-satria-utama-1b24093ab " target="_blank" rel="noopener noreferrer"
-              class="glass-btn flex-1 justify-center">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M10 6h4m-4 0v4h4V6m-4 0L8 8m6-2l2 2" />
-              </svg>
-              <span>Open</span>
-            </a>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-copy="Kiandra Gagah Satria Utama" class="copy-btn circular-btn btn-blue" aria-label="Copy LinkedIn name">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
+                </svg>
+              </button>
+              <a href="https://www.linkedin.com/in/kiandra-gagah-satria-utama-1b24093ab" target="_blank" rel="noopener noreferrer"
+                class="circular-btn btn-external-blue" aria-label="Open LinkedIn">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- GitHub Card -->
-        <div class="glass-card group" data-tilt>
+        <!-- 4. GitHub Card (Neutral Dark Slate) -->
+        <div class="glass-card card-github group" data-tilt>
           <div class="flex items-center gap-4">
-            <div
-              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-zinc-800/50">
+            <div class="icon-box icon-box-silver shrink-0">
               <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24">
                 <path
                   d="M12 .296c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.83-.258.83-.577 0-.285-.01-1.225-.015-2.2-3.338.726-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.603-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.296c0-6.627-5.373-12-12-12" />
@@ -170,97 +185,93 @@
             <div class="flex-1 min-w-0">
               <h3 class="font-semibold text-white">GitHub</h3>
               <p class="text-sm text-zinc-400 truncate">KiandrAHD</p>
-              <p class="text-xs text-zinc-500">Open source work</p>
+              <p class="text-xs text-zinc-500">Open source work & repositories</p>
             </div>
-          </div>
-          <div class="mt-4 flex gap-2">
-            <button type="button" data-copy="kiandragagah" class="copy-btn glass-btn">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
-              </svg>
-              <span class="copy-text">Copy</span>
-              <span class="copied-text hidden">Copied!</span>
-            </button>
-            <a href="https://github.com/KiandrAHD" target="_blank" rel="noopener noreferrer"
-              class="glass-btn flex-1 justify-center">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M10 6h4m-4 0v4h4V6m-4 0L8 8m6-2l2 2" />
-              </svg>
-              <span>Open</span>
-            </a>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-copy="KiandrAHD" class="copy-btn circular-btn btn-silver" aria-label="Copy GitHub username">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 6l2 2 2-2m-4 0h4" />
+                </svg>
+              </button>
+              <a href="https://github.com/KiandrAHD" target="_blank" rel="noopener noreferrer"
+                class="circular-btn btn-external-silver" aria-label="Open GitHub">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
 
-      </section>
-
-      <!-- ===== MUSIC / CURRENT VIBE WIDGET ===== -->
-      <section class="glass-card group" data-tilt>
-        <div class="flex items-center gap-4">
-          <!-- Album Art -->
-          <div
-            class="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-zinc-800/50">
-            <svg class="h-7 w-7 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M9 18V5l12-2v13M9 18a3 3 0 106 0M9 18l9-3" />
-            </svg>
-          </div>
-
-          <!-- Track Info -->
-          <div class="flex-1 min-w-0">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-medium text-zinc-400">🎵 CURRENT VIBE</span>
+        <!-- 5. Music / Current Vibe Widget -->
+        <div class="glass-card card-music group" data-tilt>
+          <div class="flex items-center gap-4">
+            <!-- Album Art -->
+            <div class="album-art shrink-0">
+              <img src="./img/Kiandra_linkind.png" alt="Album cover art" class="h-full w-full object-cover" />
             </div>
-            <p class="text-sm font-medium text-white truncate">
-              Blinding Lights
-            </p>
-            <p class="text-xs text-zinc-400 truncate">
-              The Weeknd
-            </p>
-          </div>
 
-          <!-- Equalizer -->
-          <div class="flex items-end gap-0.5 h-8">
-            <div class="equalizer-bar" style="animation-delay: 0ms;"></div>
-            <div class="equalizer-bar" style="animation-delay: 100ms;"></div>
-            <div class="equalizer-bar" style="animation-delay: 200ms;"></div>
-            <div class="equalizer-bar" style="animation-delay: 300ms;"></div>
-            <div class="equalizer-bar" style="animation-delay: 400ms;"></div>
-          </div>
+            <!-- Track Info -->
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-semibold text-emerald-400 tracking-wider">♫ CURRENT VIBE</span>
+              </div>
+              <p class="text-sm font-medium text-white truncate">
+                Blinding Lights
+              </p>
+              <p class="text-xs text-zinc-400 truncate">
+                The Weeknd
+              </p>
+            </div>
 
-          <!-- Play/Pause Toggle -->
-          <button id="music-toggle" type="button" aria-label="Play/Pause music"
-            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-zinc-800/50 text-white/70 transition-colors hover:border-white/20 hover:text-white">
-            <svg id="play-icon" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-            <svg id="pause-icon" class="h-4 w-4 hidden" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
-            </svg>
-          </button>
+            <!-- Equalizer + Pause -->
+            <div class="flex items-center gap-3 shrink-0">
+              <!-- Equalizer -->
+              <div class="flex items-end gap-0.5 h-8">
+                <div class="equalizer-bar eq-green" style="animation-delay: 0ms;"></div>
+                <div class="equalizer-bar eq-green" style="animation-delay: 100ms;"></div>
+                <div class="equalizer-bar eq-green" style="animation-delay: 200ms;"></div>
+                <div class="equalizer-bar eq-green" style="animation-delay: 300ms;"></div>
+                <div class="equalizer-bar eq-green" style="animation-delay: 400ms;"></div>
+              </div>
+
+              <!-- Play/Pause Toggle -->
+              <button id="music-toggle" type="button" aria-label="Play/Pause music"
+                class="music-btn shrink-0">
+                <svg id="play-icon" class="h-4 w-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                <svg id="pause-icon" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+                </svg>
+              </button>
+            </div>
+          </div>
         </div>
+
       </section>
 
       <!-- ===== FOOTER ACTION ===== -->
       <footer class="pt-4">
         <a href="mailto:kiandragagahsatriautama@gmail.com"
-          class="glass-cta flex w-full items-center justify-center gap-2 py-3 text-sm font-medium text-white transition-all hover:scale-[1.02] hover:border-white/20">
+          class="get-in-touch-btn flex w-full items-center justify-center gap-2 py-3 text-sm font-medium transition-all hover:scale-[1.02]">
           <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
-          <span>✉️ Get in Touch</span>
+          <span>Get in Touch</span>
         </a>
-        <p class="mt-6 text-center text-xs text-zinc-500">
-          CRAFTED WITH LIQUID GLASS & PRECISION
+        <p class="mt-6 text-center text-[11px] tracking-[0.3em] text-zinc-500 uppercase">
+          Crafted with Liquid Glass & Precision
         </p>
       </footer>
 
     </div>
   </div>
 
-  <script src="/script.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>

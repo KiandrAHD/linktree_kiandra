@@ -1,34 +1,3 @@
-/* ===== CURSOR GLOW TRACKER ===== */
-(function () {
-  const glow = document.getElementById('cursor-glow');
-  if (!glow) return;
-
-  let mouseX = 0;
-  let mouseY = 0;
-  let currentX = 0;
-  let currentY = 0;
-  const speed = 0.08;
-
-  function animate() {
-    currentX += (mouseX - currentX) * speed;
-    currentY += (mouseY - currentY) * speed;
-    glow.style.transform = `translate(${currentX}px, ${currentY}px)`;
-    requestAnimationFrame(animate);
-  }
-
-  document.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    glow.classList.add('visible');
-  });
-
-  document.addEventListener('mouseleave', () => {
-    glow.classList.remove('visible');
-  });
-
-  animate();
-})();
-
 /* ===== 3D TILT EFFECT ===== */
 (function () {
   const cards = document.querySelectorAll('[data-tilt]');
@@ -56,28 +25,22 @@
   });
 })();
 
-/* ===== COPY BUTTON FUNCTIONALITY ===== */
+/* ===== COPY BUTTON FUNCTIONALITY (icon-only feedback) ===== */
 (function () {
   const copyButtons = document.querySelectorAll('.copy-btn');
 
   copyButtons.forEach((btn) => {
     btn.addEventListener('click', async () => {
       const textToCopy = btn.getAttribute('data-copy');
-      const copyText = btn.querySelector('.copy-text');
-      const copiedText = btn.querySelector('.copied-text');
 
       try {
         await navigator.clipboard.writeText(textToCopy);
 
-        // Show "Copied!" feedback
-        if (copyText) copyText.classList.add('hidden');
-        if (copiedText) copiedText.classList.remove('hidden');
-
-        // Reset after 2 seconds
+        // Visual feedback: brighten + scale up briefly
+        btn.classList.add('copied');
         setTimeout(() => {
-          if (copyText) copyText.classList.remove('hidden');
-          if (copiedText) copiedText.classList.add('hidden');
-        }, 2000);
+          btn.classList.remove('copied');
+        }, 1500);
       } catch (err) {
         console.error('Failed to copy text:', err);
       }
@@ -85,7 +48,7 @@
   });
 })();
 
-/* ===== MUSIC PLAYER TOGGLE ===== */
+/* ===== MUSIC PLAYER TOGGLE (starts PLAYING by default) ===== */
 (function () {
   const toggle = document.getElementById('music-toggle');
   const playIcon = document.getElementById('play-icon');
@@ -94,7 +57,14 @@
 
   if (!toggle || !playIcon || !pauseIcon) return;
 
-  let isPlaying = false;
+  let isPlaying = true; // Starts in playing state (autoplay visualizer)
+
+  // Ensure initial state reflects "playing"
+  playIcon.classList.add('hidden');
+  pauseIcon.classList.remove('hidden');
+  equalizerBars.forEach((bar) => {
+    bar.style.animationPlayState = 'running';
+  });
 
   toggle.addEventListener('click', () => {
     isPlaying = !isPlaying;
@@ -112,11 +82,6 @@
         bar.style.animationPlayState = 'paused';
       });
     }
-  });
-
-  // Initialize equalizer as paused
-  equalizerBars.forEach((bar) => {
-    bar.style.animationPlayState = 'paused';
   });
 })();
 
